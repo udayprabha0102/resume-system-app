@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* For printing resume only */
+@media print {
+  body * { visibility: hidden; }
+  #resume-printable, #resume-printable * { visibility: visible; }
+  #resume-printable { position: absolute; left: 0; top: 0; width: 100%; }
+}
